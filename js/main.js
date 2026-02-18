@@ -1,5 +1,5 @@
 /* ========================================
-   Oakwood Home Goods — Main JavaScript
+   O.M.G. Resorts — Main JavaScript
    No external dependencies
    ======================================== */
 
@@ -151,13 +151,13 @@
     // Contact form
     var contactForm = document.getElementById('contact-form');
     if (contactForm) {
-        handleFormSubmit(contactForm, 'Thank you for your message! We\'ll get back to you within 1-2 business days.');
+        handleFormSubmit(contactForm, 'Thank you for your inquiry! Our reservations team will respond within 24 hours.');
     }
 
     // Newsletter form
     var newsletterForm = document.getElementById('newsletter-form');
     if (newsletterForm) {
-        handleFormSubmit(newsletterForm, 'Welcome! You\'ve been added to our mailing list.');
+        handleFormSubmit(newsletterForm, 'Welcome! You\'ll receive exclusive travel offers and destination guides.');
     }
 
     // ========== Header Scroll Effect ==========
@@ -167,7 +167,7 @@
         window.addEventListener('scroll', function () {
             var currentScroll = window.pageYOffset;
             if (currentScroll > 80) {
-                header.style.boxShadow = '0 2px 12px rgba(41, 37, 36, 0.08)';
+                header.style.boxShadow = '0 2px 12px rgba(26, 26, 46, 0.08)';
             } else {
                 header.style.boxShadow = '';
             }
